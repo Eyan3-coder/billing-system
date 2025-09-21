@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mylar net</h1>
+      <div class="voucher">
+        <h3>Voucher code</h3>
+        <input
+          type="text"
+          id="voucherInput"
+          placeholder="Enter the voucher code"
+        />
+        <p class="error"></p>
+        <button onclick="randomvoucher()">Connect</button>
+        <p>Contact : <span class="contact">0712345678</span></p>
+      </div>
+    </header>
+    <div class="packages">
+      <div class="package">
+        <div class="time">1 Hour</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">10</span></div>
+        <div class="deviceNo">1Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">6 Hour</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">20</span></div>
+        <div class="deviceNo">1Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">12 Hour</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">40</span></div>
+        <div class="deviceNo">1Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">24 Hour</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">60</span></div>
+        <div class="deviceNo">1Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">1 week</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">300</span></div>
+        <div class="deviceNo">1Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">1 week special</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">500</span></div>
+        <div class="deviceNo">2Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">1 month</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">700</span></div>
+        <div class="deviceNo">1Device</div>
+        <button>Subscribe</button>
+      </div>
+      <div class="package">
+        <div class="time">1 month special</div>
+        <div class="amount-show"><span>Ksh</span> <span class="amount">1000</span></div>
+        <div class="deviceNo">2Device</div>
+        <button>Subscribe</button>
+      </div>
+    </div>
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <h3>Confirm Payment</h3>
+        <p id="selectedPackage"></p>
+        <input
+          type="text"
+          id="phoneInput"
+          placeholder="Enter M-Pesa number (07...)"
+        />
+        <button id="payNowBtn">Pay Now</button>
+        <p id="paymentStatus"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
