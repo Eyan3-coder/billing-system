@@ -123,20 +123,16 @@ payButton.addEventListener("click", async () => {
   try {
     // Uncomment and update with your real backend API
     
-    const response = await fetch("http://localhost:5000/products", {
+    const response = await fetch("https://4c2176424313.ngrok-free.app/products", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         phone: normalizedPhone,
         amount: selectedPackage.amount,
       }),
-    });
+    });    
 
-    //const data = await response.json();
-    //console.log("Success:", data);
-    
-
-    //paymentStatus.textContent = `Processing payment for ${normalizedPhone}...`;
+    paymentStatus.textContent = `Processing payment for ${normalizedPhone}...`;
 
     // Simulate success
     setTimeout(() => {
