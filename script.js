@@ -1,43 +1,4 @@
 // ==============================
-// VOUCHER HANDLING
-// ==============================
-const voucherInput = document.getElementById("voucherInput");
-const errorMsg = document.querySelector(".error");
-
-function checkInput() {
-  if (voucherInput.value === "") {
-    errorMsg.textContent = "Please enter the voucher code to continue";
-    setTimeout(() => {
-      errorMsg.textContent = "";
-    }, 3000);
-  }
-}
-
-//Random voucher generation
-const length = 6;
-
-const uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-const lowercase = "abcdefghijklmnopqrstuvwxyz";
-const number = "0123456789";
-
-const allChars = uppercase + lowercase + number;
-
-function randomvoucher(){
-  let password = "";
-  password += uppercase[Math.floor(Math.random() * uppercase.length)];
-  password += lowercase[Math.floor(Math.random() * lowercase.length)];
-  password += number[Math.floor(Math.random() * number.length)];
-
-  while(length > password.length){
-    password += allChars[Math.floor(Math.random() * allChars.length)];
-  }
-  errorMsg.textContent = password;
-}
-
-
-
-
-// ==============================
 // MODAL HANDLING
 // ==============================
 const modal = document.getElementById("paymentModal");
